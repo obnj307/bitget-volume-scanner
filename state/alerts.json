@@ -19,6 +19,15 @@
         }
       }
     },
+    "ONDOUSDT": {
+      "stages": {
+        "near": {
+          "close": 0.2817,
+          "m15_end_utc": "2026-11-29 17:00 UTC",
+          "poc": 0.28202499999999997
+        }
+      }
+    },
     "SOLUSDT": {
       "stages": {
         "contact": {
