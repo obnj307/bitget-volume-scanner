@@ -1,4 +1,41 @@
 {
   "monitor_date_utc": "2026-11-29",
-  "sent": {}
+  "sent": {
+    "BTCUSDT": {
+      "stages": {
+        "contact": {
+          "close": 58792.9,
+          "m15_end_utc": "2026-11-29 08:30 UTC",
+          "poc": 59250.15166666667
+        }
+      }
+    },
+    "NEARUSDT": {
+      "stages": {
+        "contact": {
+          "close": 2.9043,
+          "m15_end_utc": "2026-11-29 08:30 UTC",
+          "poc": 2.934425833333333
+        }
+      }
+    },
+    "SOLUSDT": {
+      "stages": {
+        "contact": {
+          "close": 69.977,
+          "m15_end_utc": "2026-11-29 08:30 UTC",
+          "poc": 70.40385
+        }
+      }
+    },
+    "XMRUSDT": {
+      "stages": {
+        "contact": {
+          "close": 417.16,
+          "m15_end_utc": "2026-11-29 08:30 UTC",
+          "poc": 419.92
+        }
+      }
+    }
+  }
 }
