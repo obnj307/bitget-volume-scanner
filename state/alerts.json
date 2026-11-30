@@ -1,4 +1,32 @@
 {
   "monitor_date_utc": "2026-11-30",
-  "sent": {}
+  "sent": {
+    "BTCUSDT": {
+      "stages": {
+        "contact": {
+          "close": 58640.2,
+          "m15_end_utc": "2026-11-30 15:30 UTC",
+          "poc": 58731.33833333333
+        }
+      }
+    },
+    "SOLUSDT": {
+      "stages": {
+        "near": {
+          "close": 70.42,
+          "m15_end_utc": "2026-11-30 15:30 UTC",
+          "poc": 70.36691666666667
+        }
+      }
+    },
+    "SUIUSDT": {
+      "stages": {
+        "contact": {
+          "close": 0.6423,
+          "m15_end_utc": "2026-11-30 15:30 UTC",
+          "poc": 0.6471325
+        }
+      }
+    }
+  }
 }
