@@ -28,6 +28,15 @@
         }
       }
     },
+    "ETHUSDT": {
+      "stages": {
+        "contact": {
+          "close": 1580.72,
+          "m15_end_utc": "2026-12-04 13:30 UTC",
+          "poc": 1579.01525
+        }
+      }
+    },
     "ONDOUSDT": {
       "stages": {
         "contact": {
@@ -43,6 +52,15 @@
           "close": 3.3662e-06,
           "m15_end_utc": "2026-12-04 01:15 UTC",
           "poc": 3.3351249999999997e-06
+        }
+      }
+    },
+    "SUIUSDT": {
+      "stages": {
+        "contact": {
+          "close": 0.64,
+          "m15_end_utc": "2026-12-04 13:30 UTC",
+          "poc": 0.6375025
         }
       }
     }
