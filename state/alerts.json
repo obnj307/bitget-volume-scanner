@@ -1,4 +1,50 @@
 {
   "monitor_date_utc": "2026-12-04",
-  "sent": {}
+  "sent": {
+    "ALGOUSDT": {
+      "stages": {
+        "contact": {
+          "close": 0.10003,
+          "m15_end_utc": "2026-12-04 01:15 UTC",
+          "poc": 0.0999
+        }
+      }
+    },
+    "BNBUSDT": {
+      "stages": {
+        "contact": {
+          "close": 523.09,
+          "m15_end_utc": "2026-12-04 01:15 UTC",
+          "poc": 520.48425
+        }
+      }
+    },
+    "BTCUSDT": {
+      "stages": {
+        "contact": {
+          "close": 53297.8,
+          "m15_end_utc": "2026-12-04 01:15 UTC",
+          "poc": 52935.36749999999
+        }
+      }
+    },
+    "ONDOUSDT": {
+      "stages": {
+        "contact": {
+          "close": 0.2705,
+          "m15_end_utc": "2026-12-04 01:15 UTC",
+          "poc": 0.2698275
+        }
+      }
+    },
+    "PEPEUSDT": {
+      "stages": {
+        "contact": {
+          "close": 3.3662e-06,
+          "m15_end_utc": "2026-12-04 01:15 UTC",
+          "poc": 3.3351249999999997e-06
+        }
+      }
+    }
+  }
 }
