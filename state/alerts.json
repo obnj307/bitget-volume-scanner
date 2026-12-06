@@ -1,4 +1,32 @@
 {
   "monitor_date_utc": "2026-12-06",
-  "sent": {}
+  "sent": {
+    "ETHUSDT": {
+      "stages": {
+        "contact": {
+          "close": 1397.52,
+          "m15_end_utc": "2026-12-06 08:45 UTC",
+          "poc": 1395.9412499999999
+        }
+      }
+    },
+    "LINKUSDT": {
+      "stages": {
+        "contact": {
+          "close": 7.35,
+          "m15_end_utc": "2026-12-06 08:45 UTC",
+          "poc": 7.368633333333333
+        }
+      }
+    },
+    "TRUMPUSDT": {
+      "stages": {
+        "contact": {
+          "close": 0.7371,
+          "m15_end_utc": "2026-12-06 08:45 UTC",
+          "poc": 0.742135
+        }
+      }
+    }
+  }
 }
