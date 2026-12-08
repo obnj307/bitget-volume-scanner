@@ -1,4 +1,14 @@
 {
   "monitor_date_utc": "2026-12-08",
-  "sent": {}
+  "sent": {
+    "SUIUSDT": {
+      "stages": {
+        "approach": {
+          "close": 0.5859,
+          "m15_end_utc": "2026-12-08 16:45 UTC",
+          "poc": 0.5905875
+        }
+      }
+    }
+  }
 }
