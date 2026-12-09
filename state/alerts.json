@@ -1,4 +1,23 @@
 {
   "monitor_date_utc": "2026-12-09",
-  "sent": {}
+  "sent": {
+    "NEARUSDT": {
+      "stages": {
+        "contact": {
+          "close": 2.9814,
+          "m15_end_utc": "2026-12-09 14:45 UTC",
+          "poc": 2.948154166666667
+        }
+      }
+    },
+    "PEPEUSDT": {
+      "stages": {
+        "approach": {
+          "close": 3.6975e-06,
+          "m15_end_utc": "2026-12-09 14:45 UTC",
+          "poc": 3.7124083333333336e-06
+        }
+      }
+    }
+  }
 }
