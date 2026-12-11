@@ -1,23 +1,4 @@
 {
-  "monitor_date_utc": "2026-12-10",
-  "sent": {
-    "STRKUSDT": {
-      "stages": {
-        "contact": {
-          "close": 0.043499,
-          "m15_end_utc": "2026-12-10 21:15 UTC",
-          "poc": 0.043773208333333334
-        }
-      }
-    },
-    "ZECUSDT": {
-      "stages": {
-        "contact": {
-          "close": 759.56,
-          "m15_end_utc": "2026-12-10 21:15 UTC",
-          "poc": 758.0529166666668
-        }
-      }
-    }
-  }
+  "monitor_date_utc": "2026-12-11",
+  "sent": {}
 }
