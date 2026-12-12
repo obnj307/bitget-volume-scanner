@@ -1,4 +1,14 @@
 {
   "monitor_date_utc": "2026-12-12",
-  "sent": {}
+  "sent": {
+    "XRPUSDT": {
+      "stages": {
+        "contact": {
+          "close": 0.7808,
+          "m15_end_utc": "2026-12-12 19:15 UTC",
+          "poc": 0.780205
+        }
+      }
+    }
+  }
 }
