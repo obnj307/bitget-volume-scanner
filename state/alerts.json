@@ -1,4 +1,23 @@
 {
   "monitor_date_utc": "2026-12-13",
-  "sent": {}
+  "sent": {
+    "PEPEUSDT": {
+      "stages": {
+        "contact": {
+          "close": 3.6221e-06,
+          "m15_end_utc": "2026-12-13 23:30 UTC",
+          "poc": 3.621096666666667e-06
+        }
+      }
+    },
+    "XRPUSDT": {
+      "stages": {
+        "approach": {
+          "close": 0.7868,
+          "m15_end_utc": "2026-12-13 23:30 UTC",
+          "poc": 0.77908
+        }
+      }
+    }
+  }
 }
