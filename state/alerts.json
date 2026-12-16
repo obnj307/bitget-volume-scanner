@@ -1,4 +1,14 @@
 {
   "monitor_date_utc": "2026-12-16",
-  "sent": {}
+  "sent": {
+    "ENAUSDT": {
+      "stages": {
+        "contact": {
+          "close": 0.09931,
+          "m15_end_utc": "2026-12-16 15:00 UTC",
+          "poc": 0.09970833333333334
+        }
+      }
+    }
+  }
 }
