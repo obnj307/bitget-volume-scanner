@@ -1,6 +1,15 @@
 {
   "monitor_date_utc": "2026-12-18",
   "sent": {
+    "ADAUSDT": {
+      "stages": {
+        "contact": {
+          "close": 0.1299,
+          "m15_end_utc": "2026-12-18 19:45 UTC",
+          "poc": 0.12976333333333334
+        }
+      }
+    },
     "DOGEUSDT": {
       "stages": {
         "near": {
