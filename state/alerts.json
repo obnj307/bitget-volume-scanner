@@ -19,6 +19,15 @@
         }
       }
     },
+    "SUIUSDT": {
+      "stages": {
+        "contact": {
+          "close": 0.5706,
+          "m15_end_utc": "2026-12-18 15:15 UTC",
+          "poc": 0.5699875000000001
+        }
+      }
+    },
     "XRPUSDT": {
       "stages": {
         "near": {
