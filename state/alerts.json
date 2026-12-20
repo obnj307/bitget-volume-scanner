@@ -1,4 +1,23 @@
 {
   "monitor_date_utc": "2026-12-20",
-  "sent": {}
+  "sent": {
+    "DOGEUSDT": {
+      "stages": {
+        "contact": {
+          "close": 0.05004,
+          "m15_end_utc": "2026-12-20 10:30 UTC",
+          "poc": 0.04989991666666667
+        }
+      }
+    },
+    "SOLUSDT": {
+      "stages": {
+        "approach": {
+          "close": 59.699,
+          "m15_end_utc": "2026-12-20 10:30 UTC",
+          "poc": 60.280375
+        }
+      }
+    }
+  }
 }
