@@ -1,4 +1,41 @@
 {
   "monitor_date_utc": "2026-12-22",
-  "sent": {}
+  "sent": {
+    "DOGEUSDT": {
+      "stages": {
+        "near": {
+          "close": 0.04786,
+          "m15_end_utc": "2026-12-22 11:45 UTC",
+          "poc": 0.04776358333333333
+        }
+      }
+    },
+    "ONDOUSDT": {
+      "stages": {
+        "contact": {
+          "close": 0.1544,
+          "m15_end_utc": "2026-12-22 11:45 UTC",
+          "poc": 0.1551125
+        }
+      }
+    },
+    "SOLUSDT": {
+      "stages": {
+        "contact": {
+          "close": 57.583,
+          "m15_end_utc": "2026-12-22 11:45 UTC",
+          "poc": 57.771249999999995
+        }
+      }
+    },
+    "ZECUSDT": {
+      "stages": {
+        "contact": {
+          "close": 616.21,
+          "m15_end_utc": "2026-12-22 11:45 UTC",
+          "poc": 618.3146666666667
+        }
+      }
+    }
+  }
 }
