@@ -1,14 +1,4 @@
 {
-  "monitor_date_utc": "2026-12-23",
-  "sent": {
-    "PEPEUSDT": {
-      "stages": {
-        "contact": {
-          "close": 3.8684e-06,
-          "m15_end_utc": "2026-12-23 10:45 UTC",
-          "poc": 3.8729416666666666e-06
-        }
-      }
-    }
-  }
+  "monitor_date_utc": "2026-12-24",
+  "sent": {}
 }
