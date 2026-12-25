@@ -1,23 +1,4 @@
 {
-  "monitor_date_utc": "2026-12-24",
-  "sent": {
-    "DOGEUSDT": {
-      "stages": {
-        "contact": {
-          "close": 0.04952,
-          "m15_end_utc": "2026-12-24 21:30 UTC",
-          "poc": 0.04942216666666667
-        }
-      }
-    },
-    "PEPEUSDT": {
-      "stages": {
-        "contact": {
-          "close": 3.8627e-06,
-          "m15_end_utc": "2026-12-24 21:30 UTC",
-          "poc": 3.8699108333333335e-06
-        }
-      }
-    }
-  }
+  "monitor_date_utc": "2026-12-25",
+  "sent": {}
 }
