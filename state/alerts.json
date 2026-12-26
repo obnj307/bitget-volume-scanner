@@ -1,6 +1,15 @@
 {
   "monitor_date_utc": "2026-12-26",
   "sent": {
+    "BTCUSDT": {
+      "stages": {
+        "near": {
+          "close": 49638.9,
+          "m15_end_utc": "2026-12-26 18:45 UTC",
+          "poc": 49740.5775
+        }
+      }
+    },
     "PEPEUSDT": {
       "stages": {
         "approach": {
