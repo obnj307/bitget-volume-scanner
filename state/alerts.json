@@ -10,6 +10,15 @@
         }
       }
     },
+    "ETHUSDT": {
+      "stages": {
+        "contact": {
+          "close": 1571.0,
+          "m15_end_utc": "2026-12-26 22:30 UTC",
+          "poc": 1574.6808333333333
+        }
+      }
+    },
     "PEPEUSDT": {
       "stages": {
         "approach": {
