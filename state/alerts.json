@@ -1,4 +1,14 @@
 {
   "monitor_date_utc": "2026-12-26",
-  "sent": {}
+  "sent": {
+    "STRKUSDT": {
+      "stages": {
+        "contact": {
+          "close": 0.062641,
+          "m15_end_utc": "2026-12-26 07:00 UTC",
+          "poc": 0.06277799166666667
+        }
+      }
+    }
+  }
 }
