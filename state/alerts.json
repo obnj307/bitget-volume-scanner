@@ -1,46 +1,4 @@
 {
-  "monitor_date_utc": "2026-12-25",
-  "sent": {
-    "DOGEUSDT": {
-      "stages": {
-        "approach": {
-          "close": 0.05046,
-          "m15_end_utc": "2026-12-25 08:15 UTC",
-          "poc": 0.049971249999999995
-        },
-        "contact": {
-          "close": 0.04976,
-          "m15_end_utc": "2026-12-25 15:45 UTC",
-          "poc": 0.049971249999999995
-        }
-      }
-    },
-    "ETHUSDT": {
-      "stages": {
-        "contact": {
-          "close": 1565.96,
-          "m15_end_utc": "2026-12-25 15:45 UTC",
-          "poc": 1567.0005
-        }
-      }
-    },
-    "PEPEUSDT": {
-      "stages": {
-        "near": {
-          "close": 3.9299e-06,
-          "m15_end_utc": "2026-12-25 08:15 UTC",
-          "poc": 3.921445000000001e-06
-        }
-      }
-    },
-    "SUIUSDT": {
-      "stages": {
-        "contact": {
-          "close": 0.5801,
-          "m15_end_utc": "2026-12-25 15:45 UTC",
-          "poc": 0.5801775
-        }
-      }
-    }
-  }
+  "monitor_date_utc": "2026-12-26",
+  "sent": {}
 }
