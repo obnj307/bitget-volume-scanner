@@ -1,12 +1,30 @@
 {
   "monitor_date_utc": "2026-12-26",
   "sent": {
+    "PEPEUSDT": {
+      "stages": {
+        "approach": {
+          "close": 3.8934e-06,
+          "m15_end_utc": "2026-12-26 14:00 UTC",
+          "poc": 3.926362499999999e-06
+        }
+      }
+    },
     "STRKUSDT": {
       "stages": {
         "contact": {
           "close": 0.062641,
           "m15_end_utc": "2026-12-26 07:00 UTC",
           "poc": 0.06277799166666667
+        }
+      }
+    },
+    "ZECUSDT": {
+      "stages": {
+        "contact": {
+          "close": 813.19,
+          "m15_end_utc": "2026-12-26 14:00 UTC",
+          "poc": 812.1320000000001
         }
       }
     }
