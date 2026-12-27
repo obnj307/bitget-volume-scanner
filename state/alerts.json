@@ -1,6 +1,15 @@
 {
   "monitor_date_utc": "2026-12-27",
   "sent": {
+    "TAOUSDT": {
+      "stages": {
+        "near": {
+          "close": 187.49,
+          "m15_end_utc": "2026-12-27 19:45 UTC",
+          "poc": 187.16125
+        }
+      }
+    },
     "XRPUSDT": {
       "stages": {
         "contact": {
