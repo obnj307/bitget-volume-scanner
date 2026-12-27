@@ -1,4 +1,23 @@
 {
   "monitor_date_utc": "2026-12-27",
-  "sent": {}
+  "sent": {
+    "XRPUSDT": {
+      "stages": {
+        "contact": {
+          "close": 0.8029,
+          "m15_end_utc": "2026-12-27 15:15 UTC",
+          "poc": 0.803545
+        }
+      }
+    },
+    "ZECUSDT": {
+      "stages": {
+        "contact": {
+          "close": 810.2,
+          "m15_end_utc": "2026-12-27 15:15 UTC",
+          "poc": 807.2500833333334
+        }
+      }
+    }
+  }
 }
