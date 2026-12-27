@@ -1,6 +1,33 @@
 {
   "monitor_date_utc": "2026-12-27",
   "sent": {
+    "BTCUSDT": {
+      "stages": {
+        "contact": {
+          "close": 49204.8,
+          "m15_end_utc": "2026-12-27 23:15 UTC",
+          "poc": 49390.38916666667
+        }
+      }
+    },
+    "ETHUSDT": {
+      "stages": {
+        "contact": {
+          "close": 1575.48,
+          "m15_end_utc": "2026-12-27 23:15 UTC",
+          "poc": 1578.2066666666667
+        }
+      }
+    },
+    "SOLUSDT": {
+      "stages": {
+        "contact": {
+          "close": 59.718,
+          "m15_end_utc": "2026-12-27 23:15 UTC",
+          "poc": 59.902525
+        }
+      }
+    },
     "TAOUSDT": {
       "stages": {
         "near": {
