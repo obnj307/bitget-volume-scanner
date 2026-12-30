@@ -1,6 +1,15 @@
 {
   "monitor_date_utc": "2026-12-30",
   "sent": {
+    "BTCUSDT": {
+      "stages": {
+        "approach": {
+          "close": 48691.0,
+          "m15_end_utc": "2026-12-30 15:45 UTC",
+          "poc": 48251.81333333334
+        }
+      }
+    },
     "ENAUSDT": {
       "stages": {
         "contact": {
