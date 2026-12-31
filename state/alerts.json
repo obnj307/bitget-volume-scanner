@@ -1,4 +1,56 @@
 {
   "monitor_date_utc": "2026-12-31",
-  "sent": {}
+  "sent": {
+    "ENAUSDT": {
+      "stages": {
+        "approach": {
+          "close": 0.12543,
+          "m15_end_utc": "2026-12-31 09:30 UTC",
+          "poc": 0.1251535
+        },
+        "near": {
+          "close": 0.12543,
+          "m15_end_utc": "2026-12-31 09:30 UTC",
+          "poc": 0.1251535
+        }
+      }
+    },
+    "SOLUSDT": {
+      "stages": {
+        "contact": {
+          "close": 60.356,
+          "m15_end_utc": "2026-12-31 09:30 UTC",
+          "poc": 60.275975
+        },
+        "near": {
+          "close": 60.356,
+          "m15_end_utc": "2026-12-31 09:30 UTC",
+          "poc": 60.275975
+        }
+      }
+    },
+    "SUIUSDT": {
+      "stages": {
+        "contact": {
+          "close": 0.5609,
+          "m15_end_utc": "2026-12-31 09:30 UTC",
+          "poc": 0.561725
+        }
+      }
+    },
+    "XRPUSDT": {
+      "stages": {
+        "approach": {
+          "close": 0.757,
+          "m15_end_utc": "2026-12-31 09:30 UTC",
+          "poc": 0.7553283333333334
+        },
+        "near": {
+          "close": 0.757,
+          "m15_end_utc": "2026-12-31 09:30 UTC",
+          "poc": 0.7553283333333334
+        }
+      }
+    }
+  }
 }
