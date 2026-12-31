@@ -38,6 +38,15 @@
         }
       }
     },
+    "TAOUSDT": {
+      "stages": {
+        "near": {
+          "close": 157.07,
+          "m15_end_utc": "2026-12-31 22:45 UTC",
+          "poc": 157.35225
+        }
+      }
+    },
     "XRPUSDT": {
       "stages": {
         "approach": {
