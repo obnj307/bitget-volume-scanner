@@ -1,41 +1,4 @@
 {
-  "monitor_date_utc": "2026-12-30",
-  "sent": {
-    "BTCUSDT": {
-      "stages": {
-        "approach": {
-          "close": 48691.0,
-          "m15_end_utc": "2026-12-30 15:45 UTC",
-          "poc": 48251.81333333334
-        }
-      }
-    },
-    "ENAUSDT": {
-      "stages": {
-        "contact": {
-          "close": 0.12155,
-          "m15_end_utc": "2026-12-30 08:00 UTC",
-          "poc": 0.12235975
-        }
-      }
-    },
-    "SOLUSDT": {
-      "stages": {
-        "near": {
-          "close": 59.443,
-          "m15_end_utc": "2026-12-30 21:45 UTC",
-          "poc": 59.53949166666667
-        }
-      }
-    },
-    "XRPUSDT": {
-      "stages": {
-        "approach": {
-          "close": 0.7482,
-          "m15_end_utc": "2026-12-30 21:45 UTC",
-          "poc": 0.7535125
-        }
-      }
-    }
-  }
+  "monitor_date_utc": "2026-12-31",
+  "sent": {}
 }
