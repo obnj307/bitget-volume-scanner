@@ -1,23 +1,4 @@
 {
-  "monitor_date_utc": "2027-01-01",
-  "sent": {
-    "STRKUSDT": {
-      "stages": {
-        "approach": {
-          "close": 0.081767,
-          "m15_end_utc": "2027-01-01 11:30 UTC",
-          "poc": 0.08234473333333334
-        }
-      }
-    },
-    "ZECUSDT": {
-      "stages": {
-        "contact": {
-          "close": 1036.93,
-          "m15_end_utc": "2027-01-01 18:45 UTC",
-          "poc": 1040.4325
-        }
-      }
-    }
-  }
+  "monitor_date_utc": "2027-01-02",
+  "sent": {}
 }
